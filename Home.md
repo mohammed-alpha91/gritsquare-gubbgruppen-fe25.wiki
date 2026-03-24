@@ -1,15 +1,32 @@
-Features added by Mohammed
+Projektöversikt
 
-Drag-to-Delete Messages Users can now drag a specific message to the trash area to delete it, making the interface more interactive and fun.
+Kort förklaring: “Gubb Chat är ett realtids chatt-gränssnitt byggt med Firebase Realtime DB, auth och drag/drop.”
+Techstack: HTML/CSS/JS + Firebase + Bootstrap.
 
-Profanity Filter Created a list of bad words to automatically censor inappropriate usernames and messages before they are posted.
 
-Added a feature of a pop sound when successfully sending a message in Gubbchatt:
-https://dunderblixt.github.io/gritsquare-gubbgruppen-fe25/
+Funktioner:
 
-Profanity/censor feature shared with gritsquare-grupp1-fe25(Charlies grupp)
-Profanity/censor feature shared with Femcoders-FE25(Ericas grupp)
-Anti script Tag added as feature to https://github.com/Timearchitect/frontend-22-VC- (Alrik)
-Profanity/censor feature shared with Gritsquare-ChumChat-FE25 (Andreas Grupp)
+Drag-to-Delete (by Mohammed)
+Profanity filter (wordlist + censor) (by Mohammed)
+Popup-ljud vid post (by Mohammed)
 
-[ Add a custom footer](https://github.com/mohammed-alpha91/gritsquare-gubbgruppen-fe25/wiki/_new?wiki%5Bname%5D=_Footer)
+XSS-skydd (anti script-tag) Kommer att göra ifall ingen annan gör xss-skydd.
+Auth med Google
+Realtidsladdning av meddelanden (getAllUsers)
+
+
+Shared features with:
+
+Profanity/censor feature to: gritsquare-grupp1-fe25 (Charlie)
+Profanity/censor to: Femcoders-FE25 (Erica)
+XSS skydd feature for: frontend-22-VC (Alrik)
+Profanity/censor to:  Gritsquare-ChumChat-FE25 (Andreas)
+
+
+
+How to use:
+1. Öppna index.html via Live Server eller besök https://dunderblixt.github.io/gritsquare-gubbgruppen-fe25/
+2. Skriv namn + meddelande
+3. Klicka post
+4. Dra meddelande till 🗑️ för delete
+
