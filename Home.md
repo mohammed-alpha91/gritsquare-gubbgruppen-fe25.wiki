@@ -4,7 +4,7 @@ Kort förklaring: “Gubb Chat är ett realtids chatt-gränssnitt byggt med Fire
 Techstack: HTML/CSS/JS + Firebase + Bootstrap.
 
 
-Funktioner:
+FUNKTIONER:
 
 Drag-to-Delete (by Mohammed)
 
@@ -21,7 +21,7 @@ Realtidsladdning av meddelanden (getAllUsers)
 
 
 
-Shared features with:
+SHARED FEATURES WITH:
 
 Profanity/censor feature to: gritsquare-grupp1-fe25 (Charlie)
 
@@ -34,7 +34,7 @@ Profanity/censor to:  Gritsquare-ChumChat-FE25 (Andreas)
 
 
 
-How to use:
+HOW TO USE:
 1. Öppna index.html via Live Server eller besök https://dunderblixt.github.io/gritsquare-gubbgruppen-fe25/
 2. Skriv namn + meddelande
 3. Klicka post
