@@ -1,4 +1,5 @@
 PROJEKTÖVERSIKT
+
 Kort förklaring: “Gubb Chat är ett realtids chatt-gränssnitt byggt med Firebase Realtime DB, auth och drag/drop.”
 Techstack: HTML/CSS/JS + Firebase + Bootstrap.
 
