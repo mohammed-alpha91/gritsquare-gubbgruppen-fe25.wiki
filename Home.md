@@ -19,6 +19,8 @@ Auth med Google
 Realtidsladdning av meddelanden (getAllUsers)
 
 
+
+
 Shared features with:
 
 Profanity/censor feature to: gritsquare-grupp1-fe25 (Charlie)
@@ -28,6 +30,7 @@ Profanity/censor to: Femcoders-FE25 (Erica)
 XSS skydd feature for: frontend-22-VC (Alrik)
 
 Profanity/censor to:  Gritsquare-ChumChat-FE25 (Andreas)
+
 
 
 
