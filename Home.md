@@ -7,11 +7,15 @@ Techstack: HTML/CSS/JS + Firebase + Bootstrap.
 Funktioner:
 
 Drag-to-Delete (by Mohammed)
+
 Profanity filter (wordlist + censor) (by Mohammed)
+
 Popup-ljud vid post (by Mohammed)
 
 XSS-skydd (anti script-tag) Kommer att göra ifall ingen annan gör xss-skydd.
+
 Auth med Google
+
 Realtidsladdning av meddelanden (getAllUsers)
 
 
